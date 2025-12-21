@@ -1,0 +1,30 @@
+# Compiled class files
+*.class
+target/
+
+# Log files
+*.log
+logs/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database config (민감 정보)
+config/database.properties
+
+# Environment variables (민감 정보)
+.env
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
